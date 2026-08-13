@@ -1,0 +1,1212 @@
+&&n.indexOf(e)===t).join(
+
+=====
+
+).trim(),i=e=>e.replace(/([a-z0-9])([A-Z])/g,
+
+=====
+
+).toLowerCase(),a=e=>e.replace(/^([A-Z])|[\s-_]+(\w)/g,(e,t,n)=>n?n.toUpperCase():t.toLowerCase()),o=e=>{let t=a(e);return t.charAt(0).toUpperCase()+t.slice(1)},s={xmlns:
+
+=====
+
+,width:24,height:24,viewBox:
+
+=====
+
+,strokeWidth:2,strokeLinecap:
+
+=====
+
+},c=e=>{for(let t in e)if(t.startsWith(
+
+=====
+
+)return!0;return!1},l=t(e()),u=(0,l.forwardRef)(({color:e=
+
+=====
+
+,children:o,iconNode:u,...d},f)=>(0,l.createElement)(
+
+=====
+
+,a),...!o&&!c(d)&&{"aria-hidden":
+
+=====
+
+,n),...a}));return n.displayName=o(e),n},f=d(
+
+=====
+
+M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5
+
+=====
+
+M7 11V7a5 5 0 0 1 10 0v4
+
+=====
+
+M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z
+
+=====
+
+m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10
+
+=====
+
+/assets/panda-love-DPi-mr7K.png
+
+=====
+
+/__l5e/assets-v1/bcba26f3-b07a-4eee-b67c-a621bfaa450f/memory-1.jpeg
+
+=====
+
+a/v1/c3caf5d7-6a70-4cf2-b275-e12c0a2de575/bcba26f3-b07a-4eee-b67c-a621bfaa450f/memory-1.jpeg
+
+=====
+
+,size:141579,content_type:
+
+=====
+
+2026-08-13T18:04:01Z
+
+=====
+
+/__l5e/assets-v1/cb94e8d4-c72b-42a1-bc66-dbae48420820/memory-2.jpeg
+
+=====
+
+a/v1/c3caf5d7-6a70-4cf2-b275-e12c0a2de575/cb94e8d4-c72b-42a1-bc66-dbae48420820/memory-2.jpeg
+
+=====
+
+,size:147553,content_type:
+
+=====
+
+2026-08-13T18:04:25Z
+
+=====
+
+/__l5e/assets-v1/d3b55863-25f4-44be-b821-f7deb3db99ca/memory-3.jpeg
+
+=====
+
+a/v1/c3caf5d7-6a70-4cf2-b275-e12c0a2de575/d3b55863-25f4-44be-b821-f7deb3db99ca/memory-3.jpeg
+
+=====
+
+,size:100940,content_type:
+
+=====
+
+2026-08-13T18:05:15Z
+
+=====
+
+/__l5e/assets-v1/27bb4c70-eaaf-4707-84ad-c839a25f844d/memory-4.jpeg
+
+=====
+
+a/v1/c3caf5d7-6a70-4cf2-b275-e12c0a2de575/27bb4c70-eaaf-4707-84ad-c839a25f844d/memory-4.jpeg
+
+=====
+
+,size:217521,content_type:
+
+=====
+
+/__l5e/assets-v1/fcc7ecdc-78b0-4d1e-977a-828754b14090/memory-5.jpeg
+
+=====
+
+a/v1/c3caf5d7-6a70-4cf2-b275-e12c0a2de575/fcc7ecdc-78b0-4d1e-977a-828754b14090/memory-5.jpeg
+
+=====
+
+,size:50080,content_type:
+
+=====
+
+2026-08-13T18:05:14Z
+
+=====
+
+For the love of my life
+
+=====
+
+From the moment you came into my world, everything became softer, brighter, and more meaningful. This little gift is my way of saying what words alone never fully can.
+
+=====
+
+My Wajiha,
+
+Before you, my life was a quiet room with the lights half on. Then you walked in, and somehow every corner of it started to glow. I don't know how you did it — maybe with your laugh, maybe with the way you say my name, maybe just by choosing to stay — but you turned an ordinary life into a home.
+
+I want you to know that loving you has never felt like effort. It feels like breathing. When you're happy, my whole day is fixed. When you're tired, I want to carry the weight for you. When you're far, half of me is somewhere else, waiting.
+
+I built this little world of letters for you because I know I don't always say things out loud the way I feel them inside. But here, in these pages, there is nothing hidden. Every word is true. Every word is yours.
+
+So on days when you feel small, or unseen, or unsure — come back here. Read this. Remember that somewhere there is a man who thinks the world got better the day you were born.
+
+Happy birthday, my love. My favourite person. My whole heart.
+
+Forever yours,
+Abdul Ahad
+
+=====
+
+Open when you need a smile
+
+=====
+
+The way you make me smile
+
+=====
+
+Even on ordinary days, you find ways to make everything feel special.
+
+=====
+
+My Wajiha,
+
+If I ever had to explain happiness to someone, I wouldn't use words. I would just describe you — the way you get excited over small things, the way you talk with your hands, the way you steal food from my plate and then act innocent.
+
+Do you know I sometimes replay your laugh in my head when I'm stressed? It's the most calming sound in the world to me. You have this magic where you can turn a boring evening into a memory I'll keep for years.
+
+Thank you for the silly fights that end in laughter. Thank you for the random dances, the panda jokes, the late-night talks that go nowhere but somehow mean everything. Thank you for making joy so easy.
+
+So smile, my love. The world is a lot better when you do — and my world is completely lost without it.
+
+Yours, always laughing with you,
+Abdul Ahad
+
+=====
+
+Open when you miss me
+
+=====
+
+Even miles can't change this
+
+=====
+
+Distance is just a test of how far love can travel — and ours travels all the way to you.
+
+=====
+
+My dearest Wajiha,
+
+Missing you is a strange kind of ache. It doesn't hurt like a wound; it hurts like a song you can't stop humming. Every silence reminds me of your voice. Every empty chair looks like it's waiting for you.
+
+Whenever we're apart, I do this quiet thing — I imagine you here. Your hand in mine. Your head on my shoulder. Your complaints about something small. And suddenly the distance shrinks into something I can survive.
+
+Please know this: no space, no delay, no busy day has ever made me love you less. If anything, distance is the proof. Because even far away, you're still the first thought in my morning and the last one before I sleep.
+
+I'm always coming back to you. That's not a promise, it's simply what my heart does.
+
+Count the days with me,
+Abdul Ahad
+
+=====
+
+You are stronger than you know
+
+=====
+
+The world is lucky to have your kindness. I am lucky to have your heart.
+
+=====
+
+My Wajiha,
+
+I know today feels heavy. I know you're the kind of person who holds everything together for everyone else and then quietly falls apart when no one is watching. I see it, even when you hide it well.
+
+So let me hold you for a while. Put it down. You don't have to be strong every single moment — not with me. With me you can be tired, messy, unsure, and still be completely loved.
+
+You have survived every hard day you thought would break you. Every single one. That is not luck, that is strength — the quiet, stubborn, beautiful kind that lives in you.
+
+Breathe. Cry if you need to. Sleep. Tomorrow we try again, together. And I will be right here, holding your hand through every storm and every sunrise after it.
+
+Your safe place,
+Abdul Ahad
+
+=====
+
+Open when you need to feel beautiful
+
+=====
+
+You are breathtaking
+
+=====
+
+Not just in the way you look, but in the way you love.
+
+=====
+
+My beautiful Wajiha,
+
+I wish you could see yourself the way I see you — not in a mirror, but in the moments. Laughing with your eyes half closed. Sleepy in the morning with messy hair. Concentrating on something small, completely unaware that I'm staring.
+
+Those are the versions of you I fell in love with again and again.
+
+You are stunning, yes. But what truly takes my breath away is your heart — how gently you treat people, how deeply you feel, how you love with your whole self and hold nothing back.
+
+So the next time you doubt yourself, borrow my eyes for a moment. You would never doubt again.
+
+You are, and always will be, the most beautiful woman in my world.
+
+Completely yours,
+Abdul Ahad
+
+=====
+
+Open when I've hurt you
+
+=====
+
+You deserve softness from me every single day — and when I fail at that, I want you to know I feel it too.
+
+=====
+
+My Wajiha,
+
+I'm writing this on a good day, so that on a bad day you'll know exactly what my heart wants to say.
+
+I know I've hurt you sometimes. With a word said too fast. With silence when you needed my voice. With impatience you never deserved. I think about those moments more than you realise, and every time I do, something inside me aches.
+
+You never asked me to be perfect. You only ever asked me to be gentle — and there were days I failed at that. I'm sorry. Truly, without excuses.
+
+But here is my promise: I am learning you, every day. Learning when to hold you instead of arguing. Learning to listen before I answer. Learning that your feelings are never something to fix, only something to understand.
+
+If I ever make you cry again, come find this letter. Let it remind you that the man who hurt you is the same man who would rebuild the whole world just to see you smile — and he is trying, always, to be better for you.
+
+You are worth every effort. You always were.
+
+With all my regret and all my love,
+Abdul Ahad
+
+=====
+
+This is not the end of a gift. It is the beginning of many more memories to come.
+
+=====
+
+Wajiha Ahad,
+
+Three and a half years. Hundreds of conversations, a few tears, countless laughs, and one love that only kept growing.
+
+I want to grow old with you. I want boring Sundays with you. I want to argue about small things and forget why an hour later. I want to see your face across the table for the rest of my life.
+
+Thank you for choosing me — not once, but every single day, even on the days I made it hard. Thank you for your patience, your forgiveness, your soft heart.
+
+I promise to keep loving you louder than my mistakes. To keep you happy, safe and smiling. To keep writing our story with care, with honesty, and with all the love my heart can hold.
+
+Happy birthday, my forever.
+
+Yours always and only,
+Abdul Ahad
+
+=====
+
+https://www.youtube.com/embed/2P7lKLhSU3k?autoplay=1&mute=1&rel=0&loop=1&playlist=2P7lKLhSU3k
+
+=====
+
+],n=Array.from({length:18},(t,n)=>({id:n,left:Math.random()*100,size:12+Math.random()*24,duration:10+Math.random()*12,delay:Math.random()*12,color:e[Math.floor(Math.random()*e.length)]??
+
+=====
+
+}));t(n)},[]),(0,C.jsx)(
+
+=====
+
+pointer-events-none fixed inset-0 overflow-hidden
+
+=====
+
+/src/routes/index.tsx:115:5
+
+=====
+
+,width:e.size,height:e.size,color:e.color,animationDuration:
+
+=====
+
+},e.id))})}function O(){let[e,t]=(0,l.useState)([]);return(0,l.useEffect)(()=>{let e=Array.from({length:10},(e,t)=>({id:t,left:Math.random()*100,top:10+Math.random()*80,size:16+Math.random()*20,rotate:Math.random()*360,delay:Math.random()*8}));t(e)},[]),(0,C.jsxs)(
+
+=====
+
+/src/routes/index.tsx:151:5
+
+=====
+
+,width:e.size,height:e.size,transform:
+
+=====
+
+/src/routes/index.tsx:153:9
+
+=====
+
+M12 10.5c-1.5 0-2.5 1.2-2.5 2.8 0 1.4.8 2.7 2.5 2.7s2.5-1.3 2.5-2.7c0-1.6-1-2.8-2.5-2.8z
+
+=====
+
+/src/routes/index.tsx:166:11
+
+=====
+
+/src/routes/index.tsx:167:11
+
+=====
+
+/src/routes/index.tsx:168:11
+
+=====
+
+/src/routes/index.tsx:169:11
+
+=====
+
+/src/routes/index.tsx:170:11
+
+=====
+
+Cute panda holding a heart
+
+=====
+
+absolute bottom-6 right-6 h-28 w-28 animate-float opacity-90 drop-shadow-lg sm:h-36 sm:w-36
+
+=====
+
+/src/routes/index.tsx:173:7
+
+=====
+
+absolute -left-4 top-24 h-20 w-20 -rotate-12 animate-float-delayed opacity-80 drop-shadow-lg sm:h-24 sm:w-24
+
+=====
+
+/src/routes/index.tsx:181:7
+
+=====
+
+mx-auto flex max-w-2xl flex-wrap items-center justify-center gap-3 rounded-2xl border border-rose-200/60 bg-white/60 p-4 shadow-lg shadow-rose-200/20 backdrop-blur-sm
+
+=====
+
+/src/routes/index.tsx:219:5
+
+=====
+
+}]).map((e,t)=>(0,C.jsxs)(
+
+=====
+
+flex min-w-[4.5rem] flex-col items-center rounded-xl bg-gradient-to-br from-rose-100 to-white px-4 py-3 text-rose-700 shadow-sm
+
+=====
+
+/src/routes/index.tsx:221:9
+
+=====
+
+font-script text-3xl font-semibold leading-none
+
+=====
+
+/src/routes/index.tsx:225:11
+
+=====
+
+/src/routes/index.tsx:226:11
+
+=====
+
+relative mx-auto h-44 w-48
+
+=====
+
+/src/routes/index.tsx:235:5
+
+=====
+
+absolute bottom-0 left-1/2 h-20 w-32 -translate-x-1/2 rounded-b-xl rounded-t-md bg-gradient-to-b from-rose-300 to-rose-500 shadow-xl
+
+=====
+
+/src/routes/index.tsx:236:7
+
+=====
+
+absolute bottom-16 left-1/2 h-14 w-24 -translate-x-1/2 rounded-b-lg rounded-t-md bg-gradient-to-b from-rose-200 to-rose-400 shadow-lg
+
+=====
+
+/src/routes/index.tsx:237:7
+
+=====
+
+absolute bottom-28 left-1/2 -translate-x-1/2 whitespace-nowrap font-script text-lg text-rose-600
+
+=====
+
+/src/routes/index.tsx:238:7
+
+=====
+
+}),[0,1,2].map(e=>(0,C.jsx)(
+
+=====
+
+absolute bottom-[5.5rem] h-6 w-1.5 rounded-full bg-rose-100
+
+=====
+
+calc(50% + ${(e-1)*24}px)
+
+=====
+
+,children:(0,C.jsx)(
+
+=====
+
+absolute -top-3 left-1/2 h-4 w-4 -translate-x-1/2 rounded-full bg-gradient-to-t from-amber-400 to-yellow-200
+
+=====
+
+flicker 0.6s ease-in-out infinite alternate
+
+=====
+
+Cute panda cake topper
+
+=====
+
+absolute -top-6 left-1/2 h-16 w-16 -translate-x-1/2 animate-float drop-shadow-md
+
+=====
+
+/src/routes/index.tsx:251:7
+
+=====
+
+
+        @keyframes flicker {
+          0% { transform: translateX(-50%) scale(1); opacity: 0.9; }
+          100% { transform: translateX(-50%) scale(1.15); opacity: 1; }
+        }
+      
+
+=====
+
+Those little glances
+
+=====
+
+Us, silly and in love
+
+=====
+
+mx-auto max-w-5xl rounded-3xl border border-rose-200/60 bg-white/60 p-8 shadow-xl shadow-rose-200/20 backdrop-blur-sm
+
+=====
+
+/src/routes/index.tsx:279:5
+
+=====
+
+/src/routes/index.tsx:280:7
+
+=====
+
+font-script text-4xl text-rose-700
+
+=====
+
+/src/routes/index.tsx:281:9
+
+=====
+
+/src/routes/index.tsx:282:9
+
+=====
+
+Photos of us — moments I never want to forget, with a little panda love.
+
+=====
+
+grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3
+
+=====
+
+/src/routes/index.tsx:284:7
+
+=====
+
+group relative overflow-hidden rounded-2xl border-4 border-white bg-rose-50 shadow-lg shadow-rose-200/40 transition-transform duration-300 hover:-translate-y-1 hover:rotate-[-1deg]
+
+=====
+
+/src/routes/index.tsx:286:11
+
+=====
+
+,{src:e.src,alt:e.label,loading:
+
+=====
+
+aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105
+
+=====
+
+/src/routes/index.tsx:290:13
+
+=====
+
+absolute inset-x-0 bottom-0 bg-gradient-to-t from-rose-900/70 to-transparent p-3 pt-8 font-script text-lg text-rose-50
+
+=====
+
+/src/routes/index.tsx:296:13
+
+=====
+
+absolute right-3 top-3 h-5 w-5 fill-rose-400/80 text-rose-100 opacity-0 transition-opacity group-hover:opacity-100
+
+=====
+
+/src/routes/index.tsx:299:13
+
+=====
+
+mx-auto max-w-2xl rounded-3xl border border-rose-200/60 bg-gradient-to-br from-rose-50 to-white p-6 text-center shadow-xl shadow-rose-200/20 sm:p-8
+
+=====
+
+/src/routes/index.tsx:310:5
+
+=====
+
+mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-rose-100 text-rose-500
+
+=====
+
+/src/routes/index.tsx:311:7
+
+=====
+
+/src/routes/index.tsx:312:9
+
+=====
+
+font-script text-3xl text-rose-700
+
+=====
+
+/src/routes/index.tsx:314:7
+
+=====
+
+/src/routes/index.tsx:315:7
+
+=====
+
+Every time I hear this, I think of you.
+
+=====
+
+/src/routes/index.tsx:316:7
+
+=====
+
+autoplay; encrypted-media; picture-in-picture
+
+=====
+
+/src/routes/index.tsx:317:9
+
+=====
+
+/src/routes/index.tsx:325:7
+
+=====
+
+Unmute the player to hear your song.
+
+=====
+
+,style:{animationDelay:
+
+=====
+
+Open letter: ${e.label}
+
+=====
+
+/src/routes/index.tsx:342:5
+
+=====
+
+letter-card relative overflow-hidden rounded-2xl border-2 p-6 shadow-lg backdrop-blur-sm transition-all duration-500 ${t?
+
+=====
+
+border-white/60 bg-white/80 shadow-rose-200/30 hover:border-rose-200 hover:shadow-rose-300/40 animate-pulse-glow
+
+=====
+
+/src/routes/index.tsx:349:7
+
+=====
+
+mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-rose-100 to-rose-200 text-rose-500 shadow-inner
+
+=====
+
+/src/routes/index.tsx:369:13
+
+=====
+
+h-7 w-7 fill-current
+
+=====
+
+/src/routes/index.tsx:370:15
+
+=====
+
+font-script text-xl text-rose-500 line-through decoration-rose-300
+
+=====
+
+/src/routes/index.tsx:372:13
+
+=====
+
+/src/routes/index.tsx:373:13
+
+=====
+
+})]}):(0,C.jsxs)(C.Fragment,{children:[(0,C.jsx)(
+
+=====
+
+/src/routes/index.tsx:358:13
+
+=====
+
+/src/routes/index.tsx:359:15
+
+=====
+
+font-script text-2xl text-rose-700
+
+=====
+
+/src/routes/index.tsx:361:13
+
+=====
+
+/src/routes/index.tsx:362:13
+
+=====
+
+absolute right-3 top-3 rounded-full bg-rose-100 p-1.5 text-rose-400
+
+=====
+
+/src/routes/index.tsx:363:13
+
+=====
+
+/src/routes/index.tsx:364:15
+
+=====
+
+fixed inset-0 z-50 flex items-center justify-center bg-rose-950/40 p-4 backdrop-blur-sm animate-fade-in-up
+
+=====
+
+/src/routes/index.tsx:385:5
+
+=====
+
+relative max-h-[85vh] w-full max-w-lg overflow-hidden rounded-3xl border border-white/40 bg-gradient-to-br from-white via-rose-50 to-rose-100 p-8 shadow-2xl shadow-rose-900/20
+
+=====
+
+/src/routes/index.tsx:391:7
+
+=====
+
+/src/routes/index.tsx:395:9
+
+=====
+
+/src/routes/index.tsx:400:11
+
+=====
+
+/src/routes/index.tsx:403:9
+
+=====
+
+/src/routes/index.tsx:404:11
+
+=====
+
+/src/routes/index.tsx:405:13
+
+=====
+
+font-script text-4xl font-semibold text-rose-700
+
+=====
+
+/src/routes/index.tsx:407:11
+
+=====
+
+/src/routes/index.tsx:408:11
+
+=====
+
+letter-scroll max-h-[45vh] overflow-y-auto pr-2
+
+=====
+
+/src/routes/index.tsx:411:9
+
+=====
+
+whitespace-pre-wrap rounded-2xl border border-rose-100 bg-white/70 p-6 leading-relaxed text-rose-800 shadow-inner
+
+=====
+
+/src/routes/index.tsx:412:11
+
+=====
+
+/src/routes/index.tsx:417:9
+
+=====
+
+font-script text-xl text-rose-400
+
+=====
+
+/src/routes/index.tsx:418:11
+
+=====
+
+})})]})}):null}function F({onClose:e}){return(0,C.jsx)(
+
+=====
+
+fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-br from-rose-400/90 via-pink-500/90 to-rose-600/90 p-4 backdrop-blur-md animate-fade-in-up
+
+=====
+
+/src/routes/index.tsx:427:5
+
+=====
+
+relative max-w-md rounded-3xl border border-white/30 bg-white/95 p-10 text-center shadow-2xl
+
+=====
+
+/src/routes/index.tsx:433:7
+
+=====
+
+mb-2 flex justify-center
+
+=====
+
+/src/routes/index.tsx:437:9
+
+=====
+
+Cute panda celebrating Wajiha's birthday
+
+=====
+
+h-24 w-24 animate-float drop-shadow-lg
+
+=====
+
+/src/routes/index.tsx:438:11
+
+=====
+
+font-script text-4xl font-bold text-rose-700
+
+=====
+
+/src/routes/index.tsx:446:9
+
+=====
+
+Happy Birthday, Wajiha!
+
+=====
+
+/src/routes/index.tsx:447:9
+
+=====
+
+Celebrating 3.5 beautiful years of us — and many more to come.
+
+=====
+
+/src/routes/index.tsx:451:9
+
+=====
+
+/src/routes/index.tsx:452:11
+
+=====
+
+rounded-2xl border border-rose-100 bg-rose-50/70 p-5 text-left text-rose-800 shadow-inner
+
+=====
+
+/src/routes/index.tsx:455:9
+
+=====
+
+/src/routes/index.tsx:456:11
+
+=====
+
+My dearest Wajiha,
+
+On your special day, I want you to know that you are the greatest gift in my life. These past 3.5 years with you have been the happiest of my life, and I am so grateful for every laugh, every hug, and every dream we have shared.
+
+May this year bring you as much joy as you bring me. I love you more than words can say.
+
+Happy Birthday, my love.
+— Abdul Ahad
+
+=====
+
+/src/routes/index.tsx:468:9
+
+=====
+
+Read the letters again
+
+=====
+
+;function L({onUnlock:e}){let[t,n]=(0,l.useState)(
+
+=====
+
+),[r,i]=(0,l.useState)(!1),a=r=>{if(t.length>=4)return;let a=t+r;i(!1),n(a),a.length===4&&(a===I?setTimeout(e,350):setTimeout(()=>{i(!0),n(
+
+=====
+
+)},250))};return(0,C.jsxs)(
+
+=====
+
+relative flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-rose-100 via-pink-50 to-rose-200 px-4 py-12 text-rose-900
+
+=====
+
+/src/routes/index.tsx:503:5
+
+=====
+
+/src/routes/index.tsx:504:7
+
+=====
+
+/src/routes/index.tsx:505:7
+
+=====
+
+relative z-10 w-full max-w-sm rounded-3xl border border-rose-200/70 bg-white/70 p-8 text-center shadow-2xl shadow-rose-300/40 backdrop-blur-md animate-fade-in-up
+
+=====
+
+/src/routes/index.tsx:507:7
+
+=====
+
+Cute panda holding a pink heart
+
+=====
+
+mx-auto h-24 w-24 animate-float drop-shadow-xl
+
+=====
+
+/src/routes/index.tsx:508:9
+
+=====
+
+/src/routes/index.tsx:515:9
+
+=====
+
+/src/routes/index.tsx:516:9
+
+=====
+
+A little surprise is waiting inside.
+
+=====
+
+Enter our secret code, my love.
+
+=====
+
+/src/routes/index.tsx:522:9
+
+=====
+
+h-4 w-4 rounded-full transition-all duration-200 ${t.length>e?
+
+=====
+
+/src/routes/index.tsx:524:13
+
+=====
+
+/src/routes/index.tsx:533:19
+
+=====
+
+Not quite… try again 💗
+
+=====
+
+/src/routes/index.tsx:535:9
+
+=====
+
+/src/routes/index.tsx:537:13
+
+=====
+
+rounded-2xl bg-rose-50/60 py-4 text-sm font-medium text-rose-400 transition-all hover:bg-rose-100 active:scale-95
+
+=====
+
+/src/routes/index.tsx:546:11
+
+=====
+
+rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95
+
+=====
+
+/src/routes/index.tsx:556:11
+
+=====
+
+/src/routes/index.tsx:563:11
+
+=====
+
+/src/routes/index.tsx:575:9
+
+=====
+
+/src/routes/index.tsx:576:11
+
+=====
+
+ Locked with love by Abdul Ahad
+
+=====
+
+relative min-h-screen overflow-hidden bg-gradient-to-br from-rose-50 via-pink-50 to-rose-100 px-4 py-12 text-rose-900
+
+=====
+
+/src/routes/index.tsx:614:5
+
+=====
+
+/src/routes/index.tsx:615:7
+
+=====
+
+/src/routes/index.tsx:616:7
+
+=====
+
+relative z-10 mx-auto max-w-5xl space-y-16
+
+=====
+
+/src/routes/index.tsx:618:7
+
+=====
+
+/src/routes/index.tsx:619:9
+
+=====
+
+mb-2 text-sm font-medium tracking-[0.2em] text-rose-400 uppercase
+
+=====
+
+/src/routes/index.tsx:620:11
+
+=====
+
+A birthday surprise for
+
+=====
+
+font-script text-6xl font-bold text-rose-700 sm:text-7xl md:text-8xl
+
+=====
+
+/src/routes/index.tsx:621:11
+
+=====
+
+my-6 flex justify-center
+
+=====
+
+/src/routes/index.tsx:624:11
+
+=====
+
+Cute panda holding a pink heart for Wajiha
+
+=====
+
+h-32 w-32 animate-float drop-shadow-xl sm:h-40 sm:w-40
+
+=====
+
+/src/routes/index.tsx:625:13
+
+=====
+
+mx-auto mt-2 max-w-lg text-lg leading-relaxed text-rose-600/80
+
+=====
+
+/src/routes/index.tsx:633:11
+
+=====
+
+Seven love letters, a countdown to your special day, and a little panda love in every word.
+
+=====
+
+/src/routes/index.tsx:638:9
+
+=====
+
+/src/routes/index.tsx:640:9
+
+=====
+
+/src/routes/index.tsx:641:11
+
+=====
+
+/src/routes/index.tsx:642:13
+
+=====
+
+/src/routes/index.tsx:643:13
+
+=====
+
+Tap each envelope to reveal a letter written just for you.
+
+=====
+
+mx-auto mb-12 max-w-xl
+
+=====
+
+/src/routes/index.tsx:646:11
+
+=====
+
+flex items-center justify-between text-sm font-medium text-rose-500
+
+=====
+
+/src/routes/index.tsx:647:13
+
+=====
+
+/src/routes/index.tsx:651:13
+
+=====
+
+h-full rounded-full bg-gradient-to-r from-rose-400 to-rose-600 transition-all duration-700 ease-out
+
+=====
+
+grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3
+
+=====
+
+/src/routes/index.tsx:659:11
+
+=====
+
+/src/routes/index.tsx:661:15
+
+=====
+
+/src/routes/index.tsx:672:9
+
+=====
+
+/src/routes/index.tsx:673:9
+
+=====
+
+/src/routes/index.tsx:675:9
+
+=====
+
+font-script text-2xl text-rose-500
+
+=====
+
+/src/routes/index.tsx:676:11
+
+=====
+
+Made with endless love
+
+=====
+
+/src/routes/index.tsx:677:11
+
+=====
+
+Happy Birthday, my Wajiha.
+
+=====
+
+/src/routes/index.tsx:681:24
+
+=====
+
+/src/routes/index.tsx:682:21
+
+=====
+
+/src/routes/index.tsx:610:25

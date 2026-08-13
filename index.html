@@ -1,0 +1,611 @@
+<!DOCTYPE html><html lang="en" data-tsd-source="/src/routes/__root.tsx:119:5"><head data-tsd-source="/src/routes/__root.tsx:120:7"><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="./assets/panda-love-DPi-mr7K.png"/><link rel="stylesheet" href="./assets/styles-CvNr_Ini.css" data-precedence="default"/><style>@font-face{font-family:'Dancing Script';font-style:normal;font-weight:400 700;src:url(./assets/fonts/dancing-script-400.woff2) format('woff2-variations');font-display:swap}@font-face{font-family:'Inter';font-style:normal;font-weight:300 900;src:url(./assets/fonts/inter-400.woff2) format('woff2-variations');font-display:swap}</style><link rel="manifest" href="manifest.json"/><meta name="theme-color" content="#e11d48"/><link rel="apple-touch-icon" href="icons/icon-192.png"/><title>Happy Birthday Wajiha — A Gift of Love</title><meta name="author" content="Abdul Ahad"/><meta name="description" content="A birthday surprise of love letters, memories, and music made just for Wajiha Ahad."/><meta property="og:title" content="Happy Birthday Wajiha — A Gift of Love"/><meta property="og:description" content="A birthday surprise of love letters, memories, and music made just for Wajiha Ahad."/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Happy Birthday Wajiha — A Gift of Love"/><meta name="twitter:description" content="A birthday surprise of love letters, memories, and music made just for Wajiha Ahad."/><link rel="modulepreload" href="./assets/index-Ca1UxbSs.js"/><link rel="modulepreload" href="./assets/routes-GRv-R5E5.js"/><link rel="icon" href="icons/icon-192.png" type="image/png"/>
+<style>
+	@font-face {
+		font-family: 'CameraPlainVariable';
+		src: url('https://cdn.gpteng.co/mcp-widgets/v1/fonts/CameraPlainVariable.woff2') format('woff2');
+		font-weight: 100 900;
+		font-style: normal;
+		font-display: swap;
+	}
+
+	#lovable-badge {
+		--badge-bg: #1b1b1b;
+		--badge-text: #c5c1b9;
+		--badge-text-hover: #dcdad5;
+		--badge-radius: 6px;
+		--badge-padding: 8px;
+		--badge-gap: 6px;
+		--badge-shadow: 
+			0 0 0 1px rgba(0, 0, 0, 0.88),
+			0 1px 0 0 rgba(0, 0, 0, 0.04),
+			0 2px 2px -1px rgba(0, 0, 0, 0.08),
+			0 4px 4px -2px rgba(0, 0, 0, 0.08),
+			0 8px 8px -4px rgba(0, 0, 0, 0.08),
+			0 16px 16px -8px rgba(0, 0, 0, 0.08);
+		--badge-transition-duration: 0.2s;
+		--badge-transition-easing: cubic-bezier(0.16, 1, 0.32, 1);
+		--focus-color: #575ECF;
+		--focus-offset: 2px;
+		--focus-width: 2px;
+		
+		position: fixed;
+		bottom: 12px;
+		right: 12px;
+		height: 24px;
+		display: flex;
+		align-items: center;
+		z-index: 1000000;
+		background-color: var(--badge-bg) !important;
+		color: var(--badge-text) !important;
+		border-radius: var(--badge-radius);
+		box-shadow: var(--badge-shadow) !important;
+		font-size: 12px;
+		font-family: CameraPlainVariable, "CameraPlainVariable Fallback", -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+		font-weight: 400 !important;
+		text-transform: none !important;
+		font-feature-settings: normal !important;
+		transform: translateZ(0);
+		will-change: transform, opacity;
+	}
+
+	#lovable-badge-cta {
+		display: flex;
+		align-items: center;
+		gap: var(--badge-gap);
+		padding: 0 var(--badge-padding);
+		height: 100%;
+		color: inherit;
+		text-decoration: none;
+		white-space: nowrap;
+		border-radius: var(--badge-radius) 0 0 var(--badge-radius);
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-cta:hover {
+		background: rgba(255, 255, 255, 0.04);
+		color: var(--badge-text-hover);
+	}
+
+	#lovable-badge-cta:active {
+		transform: scale(0.98);
+	}
+
+	#lovable-badge-cta:focus {
+		outline: none;
+	}
+
+	#lovable-badge-cta:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: var(--focus-offset);
+		z-index: 1;
+	}
+
+	#lovable-badge-text {
+		line-height: 1;
+	}
+
+	#lovable-badge-divider {
+		width: 1px;
+		height: 24px;
+		background-color: rgba(255, 255, 255, 0.04);
+		flex-shrink: 0;
+	}
+
+	#lovable-badge-close {
+		width: 24px;
+		height: 24px;
+		min-width: 24px;
+		min-height: 24px;
+		cursor: pointer;
+		background: none;
+		border: none;
+		padding: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 0 var(--badge-radius) var(--badge-radius) 0;
+		flex-shrink: 0;
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-close:hover {
+		background: rgba(255, 255, 255, 0.04);
+	}
+
+	#lovable-badge-close:active {
+		transform: scale(0.92);
+	}
+
+	#lovable-badge-close:focus {
+		outline: none;
+	}
+
+	#lovable-badge-close:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: calc(var(--focus-offset) * -1);
+		z-index: 1;
+	}
+
+	#lovable-badge-close svg path {
+		fill: var(--badge-text);
+		transition: fill var(--badge-transition-duration) ease;
+	}
+
+	#lovable-badge-close:hover svg path {
+		fill: var(--badge-text-hover);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		#lovable-badge-cta,
+		#lovable-badge-close,
+		#lovable-badge-close svg path {
+			transition: none;
+		}
+		
+		#lovable-badge-cta:active,
+		#lovable-badge-close:active {
+			transform: none;
+		}
+	}
+
+	@media (prefers-contrast: high) {
+		#lovable-badge {
+			--badge-bg: #000;
+			--badge-text: #fff;
+			--badge-text-hover: #fff;
+			border: 2px solid currentColor;
+		}
+		
+		#lovable-badge-cta:focus-visible,
+		#lovable-badge-close:focus-visible {
+			outline-width: 3px;
+		}
+	}
+</style>
+<meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/746526fa6b154b3bb2d00400da25d09b/id-preview-10de7d7c--c3caf5d7-6a70-4cf2-b275-e12c0a2de575.lovable.app-1786645116080.png"><meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/746526fa6b154b3bb2d00400da25d09b/id-preview-10de7d7c--c3caf5d7-6a70-4cf2-b275-e12c0a2de575.lovable.app-1786645116080.png"></head><body data-tsd-source="/src/routes/__root.tsx:123:7"><!--$--><main class="relative flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-rose-100 via-pink-50 to-rose-200 px-4 py-12 text-rose-900" data-tsd-source="/src/routes/index.tsx:503:5"><div class="pointer-events-none fixed inset-0 overflow-hidden" data-tsd-source="/src/routes/index.tsx:115:5"></div><div class="pointer-events-none fixed inset-0 overflow-hidden" data-tsd-source="/src/routes/index.tsx:151:5"><img src="./assets/panda-love-DPi-mr7K.png" alt="Cute panda holding a heart" class="absolute bottom-6 right-6 h-28 w-28 animate-float opacity-90 drop-shadow-lg sm:h-36 sm:w-36" width="144" height="144" loading="lazy" data-tsd-source="/src/routes/index.tsx:173:7"/><img src="./assets/panda-love-DPi-mr7K.png" alt="" class="absolute -left-4 top-24 h-20 w-20 -rotate-12 animate-float-delayed opacity-80 drop-shadow-lg sm:h-24 sm:w-24" width="96" height="96" loading="lazy" data-tsd-source="/src/routes/index.tsx:181:7"/></div><div class="relative z-10 w-full max-w-sm rounded-3xl border border-rose-200/70 bg-white/70 p-8 text-center shadow-2xl shadow-rose-300/40 backdrop-blur-md animate-fade-in-up" data-tsd-source="/src/routes/index.tsx:507:7"><img src="./assets/panda-love-DPi-mr7K.png" alt="Cute panda holding a pink heart" class="mx-auto h-24 w-24 animate-float drop-shadow-xl" width="96" height="96" data-tsd-source="/src/routes/index.tsx:508:9"/><h1 class="mt-4 font-script text-4xl text-rose-700" data-tsd-source="/src/routes/index.tsx:515:9">Wajiha Ahad</h1><p class="mt-2 text-sm leading-relaxed text-rose-500" data-tsd-source="/src/routes/index.tsx:516:9">A little surprise is waiting inside.<br data-tsd-source="/src/routes/index.tsx:518:11"/>Enter our secret code, my love.</p><div class="mt-6 flex justify-center gap-3 " data-tsd-source="/src/routes/index.tsx:522:9"><span class="h-4 w-4 rounded-full transition-all duration-200 bg-rose-200" data-tsd-source="/src/routes/index.tsx:524:13"></span><span class="h-4 w-4 rounded-full transition-all duration-200 bg-rose-200" data-tsd-source="/src/routes/index.tsx:524:13"></span><span class="h-4 w-4 rounded-full transition-all duration-200 bg-rose-200" data-tsd-source="/src/routes/index.tsx:524:13"></span><span class="h-4 w-4 rounded-full transition-all duration-200 bg-rose-200" data-tsd-source="/src/routes/index.tsx:524:13"></span></div><div class="mt-7 grid grid-cols-3 gap-3" data-tsd-source="/src/routes/index.tsx:535:9"><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">1</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">2</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">3</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">4</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">5</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">6</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">7</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">8</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:537:13">9</button><button type="button" class="rounded-2xl bg-rose-50/60 py-4 text-sm font-medium text-rose-400 transition-all hover:bg-rose-100 active:scale-95" data-tsd-source="/src/routes/index.tsx:546:11">Clear</button><button type="button" class="rounded-2xl bg-rose-50 py-4 text-xl font-semibold text-rose-700 shadow-sm transition-all hover:bg-rose-100 hover:shadow-md active:scale-95" data-tsd-source="/src/routes/index.tsx:556:11">0</button><button type="button" class="rounded-2xl bg-rose-50/60 py-4 text-sm font-medium text-rose-400 transition-all hover:bg-rose-100 active:scale-95" data-tsd-source="/src/routes/index.tsx:563:11">⌫</button></div><p class="mt-6 flex items-center justify-center gap-1 text-xs text-rose-400" data-tsd-source="/src/routes/index.tsx:575:9"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock h-3 w-3" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:576:11"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> Locked with love by Abdul Ahad</p></div></main><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><script class="$tsr" id="$tsr-stream-barrier">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["./assets/index-Ca1UxbSs.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"./assets/index-Ca1UxbSs.js"}}]},"/":$R[8]={preloads:$R[9]=["./assets/routes-GRv-R5E5.js"]}}},matches:$R[10]=[$R[11]={i:"__root__ ",u:1786653168247,s:"success",ssr:!0},$R[12]={i:"  ",u:1786653168247,s:"success",ssr:!0}],lastMatchId:"  "})($R["tsr"]);$_TSR.e();document.currentScript.remove()</script><script type="module" async="" src="./assets/index-Ca1UxbSs.js"></script>
+<aside
+	id="lovable-badge"
+	role="complementary"
+	dir="ltr"
+	lang="en"
+	aria-label="Edit with Lovable" style="left:12px;right:auto;">
+	<a
+		id="lovable-badge-cta" 
+		target="_blank" 
+		href="https://lovable.dev/projects/lovp_5yt29xqznt8nws1gy9nhqvxvez?utm_source=lovable-badge"
+		rel="noopener nofollow"
+		aria-label="Edit with Lovable">
+		<span id="lovable-badge-text">Edit with</span>
+		<svg xmlns="http://www.w3.org/2000/svg" width="52" height="16" fill="none" viewBox="0 0 52 16">
+  <path fill="#FCFBF8" fill-rule="evenodd" d="M20.318 5.25c.643 0 1.206.14 1.69.418a2.81 2.81 0 0 1 1.118 1.191c.266.513.4 1.115.4 1.807s-.134 1.296-.4 1.812a2.81 2.81 0 0 1-1.118 1.193c-.484.278-1.047.418-1.69.418s-1.208-.14-1.695-.418a2.85 2.85 0 0 1-1.125-1.193c-.262-.516-.393-1.12-.393-1.812s.131-1.294.393-1.807a2.848 2.848 0 0 1 1.125-1.191c.487-.279 1.052-.418 1.695-.418Zm0 1.425c-.27 0-.504.076-.7.228-.193.147-.34.37-.443.67-.102.295-.153.66-.153 1.093 0 .435.05.801.153 1.1.102.3.25.524.443.676.196.147.43.22.7.22.27 0 .502-.073.694-.22.193-.152.341-.375.443-.67.103-.299.153-.667.153-1.106 0-.65-.112-1.145-.337-1.481a1.08 1.08 0 0 0-.953-.51ZM32.7 5.25c.61 0 1.127.1 1.549.3.422.197.74.48.953.849.217.368.325.809.325 1.32v2.704c0 .29.02.562.062.812.044.245.108.4.19.466V12h-1.935a5.895 5.895 0 0 1-.105-.684 7.745 7.745 0 0 1-.02-.228 2.293 2.293 0 0 1-.151.203c-.205.242-.47.437-.793.584-.32.143-.685.215-1.094.215-.406 0-.77-.08-1.094-.24a1.845 1.845 0 0 1-.756-.682 1.984 1.984 0 0 1-.27-1.045c0-.606.178-1.069.535-1.388.356-.324.87-.534 1.542-.633l1.125-.16c.225-.032.403-.074.534-.123a.622.622 0 0 0 .288-.196.549.549 0 0 0 .093-.327.65.65 0 0 0-.11-.367.702.702 0 0 0-.32-.27c-.14-.07-.31-.105-.51-.105-.32 0-.576.083-.768.251-.193.164-.298.39-.314.676h-1.923c.016-.434.147-.82.393-1.155.25-.34.596-.604 1.039-.792.442-.189.954-.283 1.535-.283Zm.99 3.498a.98.98 0 0 1-.215.14 2.49 2.49 0 0 1-.584.178l-.473.092c-.315.061-.553.156-.713.283-.155.127-.233.305-.233.534 0 .23.084.412.252.547.168.135.383.203.645.203s.494-.058.694-.173c.201-.118.355-.282.461-.49.11-.21.166-.448.166-.714v-.6Zm4.526-2.375c.065-.125.138-.243.221-.349.197-.25.437-.44.719-.571.282-.135.6-.203.952-.203.528 0 .988.138 1.377.412.389.275.688.67.896 1.186.21.512.314 1.12.314 1.824 0 .7-.107 1.309-.32 1.825-.213.512-.518.906-.915 1.18-.393.275-.854.412-1.383.412-.352 0-.667-.062-.946-.184a1.832 1.832 0 0 1-.7-.554 2.2 2.2 0 0 1-.234-.383V12h-1.843V3h1.862v3.373Zm1.284.296c-.274 0-.51.085-.707.253-.192.163-.338.397-.436.7a3.376 3.376 0 0 0-.148 1.05c0 .406.05.759.148 1.058.098.299.243.53.436.694.197.164.433.246.707.246.279 0 .512-.082.7-.246.193-.164.336-.395.43-.694.099-.3.148-.652.148-1.058 0-.405-.05-.757-.147-1.056-.095-.299-.238-.53-.43-.694a1.015 1.015 0 0 0-.7-.253Zm9.416-1.419c.602 0 1.136.131 1.604.393.466.262.829.643 1.086 1.143.263.5.394 1.097.394 1.794 0 .25-.002.449-.006.596H47.51c.018.288.071.538.164.75a1.3 1.3 0 0 0 .491.596c.214.13.465.196.757.196.319 0 .583-.082.792-.246.209-.167.34-.403.393-.706h1.862a2.48 2.48 0 0 1-.485 1.235 2.54 2.54 0 0 1-1.051.805c-.439.188-.949.283-1.53.283-.655 0-1.225-.125-1.708-.375a2.672 2.672 0 0 1-1.13-1.143c-.267-.508-.4-1.137-.4-1.887 0-.712.14-1.327.418-1.843a2.86 2.86 0 0 1 1.155-1.186c.491-.27 1.051-.405 1.678-.405Zm-.044 1.345c-.274 0-.516.068-.725.203a1.29 1.29 0 0 0-.479.59 2.045 2.045 0 0 0-.132.498h2.562a1.873 1.873 0 0 0-.138-.602 1.061 1.061 0 0 0-.418-.516 1.243 1.243 0 0 0-.67-.173Z" clip-rule="evenodd"/>
+  <path fill="#FCFBF8" d="m26.605 9.995 1.342-4.566h1.924L27.628 12h-2.07l-2.33-6.57h1.98l1.397 4.565Zm-13.013.143h2.256c1.632 0 1.421 1.837 1.418 1.861h-5.603V3h1.93v7.138Zm31.516 1.861h-1.862V3h1.862v8.999Z"/>
+  <path fill="url(#a)" fill-rule="evenodd" d="M2.7 3c1.492 0 2.7 1.192 2.7 2.663v1.012h.9c1.49 0 2.7 1.192 2.7 2.662S7.791 12 6.3 12H0V5.663C0 4.193 1.209 3 2.7 3Z" clip-rule="evenodd"/>
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(-1.54236 7.07838 -10.231 -2.15602 4.627 5.022)" gradientUnits="userSpaceOnUse">
+      <stop offset=".106" stop-color="#FE7B02"/>
+      <stop offset=".394" stop-color="#FE3F21"/>
+      <stop offset=".608" stop-color="#F858BC"/>
+      <stop offset=".929" stop-color="#575ECF"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+
+	</a>
+	
+	<span id="lovable-badge-divider" aria-hidden="true"></span>
+	
+	<button 
+		id="lovable-badge-close"
+		aria-label="Dismiss"
+		title="Dismiss"
+		type="button">
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true">
+			<path d="M10.646 4.646a.5.5 0 1 1 .707.708L8.707 8l2.646 2.646a.5.5 0 1 1-.707.707L8 8.707l-2.646 2.646a.5.5 0 1 1-.708-.707L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708L8 7.293l2.646-2.647Z"/>
+		</svg>
+	</button>
+</aside>
+<style>
+  #lovable-badge { display: none !important; }
+  #bibi-quest {
+    position: fixed; inset: 0; z-index: 2147483000; display: none;
+    align-items: center; justify-content: center; text-align: center;
+    padding: 22px; overflow: hidden;
+    background: radial-gradient(circle at 15% 10%, #fff1f2, #fdf2f8 45%, #ffe4e6 90%);
+    color: #881337;
+  }
+  #bibi-quest.bibi-open { display: flex; }
+  #bibi-quest .bibi-bg { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  #bibi-quest .bibi-bg span { position: absolute; opacity: .35; animation: bibi-drift 7s ease-in-out infinite; }
+  #bibi-quest .bibi-card {
+    position: relative; z-index: 2; width: 100%; max-width: 430px;
+    background: rgba(255,255,255,.82); border: 1px solid rgba(244,114,182,.35);
+    border-radius: 28px; padding: 34px 26px; box-shadow: 0 30px 70px -20px rgba(190,24,93,.35);
+    backdrop-filter: blur(12px); animation: bibi-pop .45s cubic-bezier(.16,1,.3,1);
+  }
+  #bibi-quest .bibi-eyes { font-size: 44px; line-height: 1; }
+  #bibi-quest .bibi-title { font-family: 'Dancing Script', 'Segoe Script', cursive; font-weight: 700; font-size: 34px; color: #9d174d; margin: 12px 0 8px; line-height: 1.15; }
+  #bibi-quest .bibi-q { font-family: 'Dancing Script', 'Segoe Script', cursive; font-weight: 700; font-size: 40px; color: #be123c; margin: 4px 0 22px; line-height: 1.2; }
+  #bibi-quest .bibi-body { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; color: #9f1239; margin: 0 0 22px; }
+  #bibi-quest .bibi-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  #bibi-quest button.bibi-btn {
+    font-family: 'Dancing Script', 'Segoe Script', cursive; font-weight: 700; font-size: 21px;
+    color: #fff; cursor: pointer; border: 0; border-radius: 999px; padding: 12px 24px;
+    background: linear-gradient(135deg, #fb7185, #e11d48); box-shadow: 0 10px 24px -8px rgba(225,29,72,.55);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  #bibi-quest button.bibi-btn:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 16px 30px -10px rgba(225,29,72,.65); }
+  #bibi-quest button.bibi-btn.bibi-soft { background: linear-gradient(135deg, #fda4af, #f472b6); }
+  #bibi-quest .bibi-shake { animation: bibi-shake .45s; }
+  #bibi-quest .bibi-toast { margin-top: 14px; font-family: 'Inter', sans-serif; font-size: 14px; color: #be123c; min-height: 20px; font-weight: 600; }
+  #bibi-confetti { position: fixed; inset: 0; z-index: 2147483100; pointer-events: none; overflow: hidden; }
+  #bibi-confetti span { position: absolute; top: -40px; animation: bibi-fall linear forwards; }
+  #bibi-banner {
+    position: fixed; left: 50%; top: 12%; z-index: 2147483200; transform: translate(-50%,0);
+    font-family: 'Dancing Script', 'Segoe Script', cursive; font-weight: 700; font-size: clamp(26px, 5vw, 42px);
+    color: #fff; text-shadow: 0 4px 18px rgba(157,23,77,.55); text-align: center;
+    animation: bibi-banner 6.5s ease forwards; pointer-events: none; white-space: nowrap;
+  }
+  @keyframes bibi-pop { from { transform: scale(.82); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  @keyframes bibi-drift { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-24px) rotate(8deg); } }
+  @keyframes bibi-shake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-10px); } 40% { transform: translateX(10px); } 60% { transform: translateX(-7px); } 80% { transform: translateX(7px); } }
+  @keyframes bibi-fall { to { transform: translateY(110vh) rotate(720deg); opacity: .9; } }
+  @keyframes bibi-banner { 0%,70% { opacity: 0; transform: translate(-50%,-20px) scale(.8); } 12%,55% { opacity: 1; transform: translate(-50%,0) scale(1); } 100% { opacity: 0; transform: translate(-50%,-16px) scale(.85); } }
+  #bibi-quest .bibi-meter { height: 18px; border-radius: 999px; background: rgba(225,29,72,.12); overflow: hidden; margin: 6px 0 12px; border: 1px solid rgba(225,29,72,.2); }
+  #bibi-quest .bibi-meter i { display: block; height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, #fda4af, #e11d48); transition: width .3s ease; }
+  #bibi-quest .bibi-meter-label { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; color: #be123c; margin-bottom: 4px; min-height: 20px; }
+  #bibi-quest .bibi-meter-full { font-family: 'Dancing Script', cursive; font-weight: 700; font-size: 30px; color: #be123c; margin-top: 8px; }
+  #bibi-quest .bibi-cake { position: relative; width: min(300px, 72vw); margin: 8px auto 18px; }
+  #bibi-quest .bibi-cake-frost { height: 15px; margin: 0 -6px 4px; border-radius: 6px; background: #fff; }
+  #bibi-quest .bibi-tray { display: flex; justify-content: space-around; align-items: flex-end; }
+  #bibi-quest .bibi-candle { position: relative; cursor: pointer; user-select: none; padding: 4px 8px; }
+  #bibi-quest .bibi-candle .bibi-flame { font-size: 22px; line-height: 1; display: inline-block; animation: bibi-flicker .4s ease-in-out infinite alternate; }
+  #bibi-quest .bibi-candle.out { cursor: default; }
+  #bibi-quest .bibi-candle.out .bibi-flame { visibility: hidden; }
+  #bibi-quest .bibi-candle .bibi-smoke { position: absolute; top: 0; left: 50%; font-size: 12px; opacity: 0; transform: translateX(-50%); }
+  #bibi-quest .bibi-candle.out .bibi-smoke { animation: bibi-rise 1.7s ease-out forwards; }
+  #bibi-quest .bibi-stick { width: 6px; height: 22px; margin: 0 auto; background: linear-gradient(180deg, #fcd34d, #f59e0b); border-radius: 2px; }
+  #bibi-quest .bibi-cake-base { height: 72px; border-radius: 10px 10px 18px 18px; background: linear-gradient(180deg, #fda4af, #ec4899); box-shadow: 0 12px 24px -8px rgba(190,24,93,.45); }
+  #bibi-quest .bibi-plate { width: 112%; margin-left: -6%; height: 8px; border-radius: 4px; background: #fce7f3; box-shadow: 0 2px 8px rgba(190,24,93,.3); }
+  @keyframes bibi-flicker { from { transform: scale(1); } to { transform: scale(1.28); } }
+  @keyframes bibi-rise { from { opacity: 1; transform: translate(-50%, 0); } to { opacity: 0; transform: translate(-50%, -30px); } }
+  #bibi-reasons { margin: 0 auto; max-width: 900px; }
+  #bibi-reasons .bibi-r-wrap { background: rgba(255,255,255,.6); border: 1px solid rgba(244,114,182,.3); border-radius: 24px; padding: 28px 18px; backdrop-filter: blur(12px); box-shadow: 0 20px 50px -20px rgba(190,24,93,.3); text-align: center; }
+  #bibi-reasons .bibi-r-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin-top: 16px; }
+  #bibi-reasons .bibi-r-card { perspective: 900px; height: 116px; cursor: pointer; }
+  #bibi-reasons .bibi-r-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .6s; }
+  #bibi-reasons .bibi-r-card.flip .bibi-r-inner { transform: rotateY(180deg); }
+  #bibi-reasons .bibi-r-face { position: absolute; inset: 0; backface-visibility: hidden; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px; border-radius: 16px; }
+  #bibi-reasons .bibi-r-front { background: linear-gradient(160deg, #fff1f2, #ffe4e6); border: 1px solid rgba(244,114,182,.35); color: #be123c; }
+  #bibi-reasons .bibi-r-back { background: linear-gradient(160deg, #fb7185, #e11d48); color: #fff; transform: rotateY(180deg); font-family: 'Inter', system-ui, sans-serif; font-size: 13px; line-height: 1.45; box-shadow: 0 12px 26px -10px rgba(225,29,72,.55); }
+  #bibi-reasons .bibi-r-num { font-family: 'Dancing Script', cursive; font-weight: 700; font-size: 34px; }
+  #bibi-reasons .bibi-r-heart { display: inline-block; margin-top: 2px; font-size: 16px; animation: bibi-flicker .6s ease-in-out infinite alternate; }
+  #bibi-lightbox { position: fixed; inset: 0; z-index: 2147483300; display: none; align-items: center; justify-content: center; background: rgba(76,5,25,.78); backdrop-filter: blur(6px); }
+  #bibi-lightbox.open { display: flex; }
+  #bibi-lightbox .bibi-lb-frame { position: relative; max-width: 92vw; }
+  #bibi-lightbox img { max-width: 92vw; max-height: 80vh; border-radius: 18px; border: 4px solid #fff; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  #bibi-lightbox .bibi-lb-cap { position: absolute; left: 0; right: 0; bottom: -40px; text-align: center; font-family: 'Dancing Script', cursive; font-size: 22px; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+  #bibi-lightbox .bibi-lb-x { position: absolute; top: -14px; right: -14px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: #fff; color: #be123c; font-size: 18px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.35); }
+  #bibi-heart { position: fixed; z-index: 2147483400; pointer-events: none; left: 0; top: 0; animation: bibi-heart-rise 1.8s ease-out forwards; }
+  @keyframes bibi-heart-rise { 0% { transform: translate(-50%,-50%) scale(.7) rotate(0); opacity: 1; } 100% { transform: translate(-50%, calc(-50% - 150px)) scale(1.15) rotate(var(--rot, 20deg)); opacity: 0; } }
+</style>
+<div id="bibi-quest" aria-hidden="true"></div>
+<script>
+(function () {
+  if (window.__bibiQuestLoaded) return;
+  window.__bibiQuestLoaded = true;
+  var EMOJIS = ['💖','❤️','💗','🩷','🌸','🎉','✨','⭐','🥰','🎂'];
+  var CARD = null, Q = null;
+
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt != null) e.innerHTML = txt;
+    return e;
+  }
+  function card() {
+    CARD = el('div', 'bibi-card');
+    var bg = el('div', 'bibi-bg');
+    for (var i = 0; i < 14; i++) {
+      var s = el('span', '', EMOJIS[i % EMOJIS.length]);
+      s.style.left = (i * 7.2) + '%';
+      s.style.fontSize = (16 + (i % 5) * 8) + 'px';
+      s.style.top = (20 + ((i * 37) % 60)) + '%';
+      s.style.animationDelay = (i * 0.45) + 's';
+      bg.appendChild(s);
+    }
+    Q.innerHTML = '';
+    Q.appendChild(bg);
+    Q.appendChild(CARD);
+  }
+  function actions(btns) {
+    var a = el('div', 'bibi-actions');
+    btns.forEach(function (b) {
+      var btn = el('button', 'bibi-btn' + (b.soft ? ' bibi-soft' : ''), b.label);
+      btn.addEventListener('click', b.fn);
+      a.appendChild(btn);
+    });
+    return a;
+  }
+  function toast(msg) {
+    var old = CARD.querySelector('.bibi-toast');
+    if (old) old.remove();
+    CARD.appendChild(el('div', 'bibi-toast', msg));
+  }
+  function naughty(label) {
+    var t = CARD.querySelector('.bibi-toast') || el('div', 'bibi-toast', '');
+    if (!t.parentNode) CARD.appendChild(t);
+    t.textContent = label;
+    t.classList.remove('bibi-shake');
+    void t.offsetWidth;
+    t.classList.add('bibi-shake');
+  }
+
+  function step1() {
+    card();
+    CARD.appendChild(el('div', 'bibi-eyes', '🌸🥺🌸'));
+    CARD.appendChild(el('div', 'bibi-title', 'My love, one honest question before your surprise…'));
+    CARD.appendChild(el('div', 'bibi-q', 'Are you angry with me? 😔'));
+    CARD.appendChild(el('div', 'bibi-body', 'Tell me truthfully, from your heart — no running away, only honesty.'));
+    CARD.appendChild(actions([
+      { label: 'No, not at all 🥰', fn: step1a, soft: true },
+      { label: 'Yes, a little 🥺', fn: step1b }
+    ]));
+  }
+  function step1a() {
+    card();
+    CARD.appendChild(el('div', 'bibi-eyes', '🥹💗🥹'));
+    CARD.appendChild(el('div', 'bibi-title', 'Phew… thank you, my love'));
+    CARD.appendChild(el('div', 'bibi-body', 'Even so, forgive me for every tiny moment I ever fell short. You hold my whole heart, Wajiha — I adore you more than words can ever say. Please forgive your Babu.'));
+    CARD.appendChild(actions([
+      { label: 'I forgive you, Babu 💖', fn: step2 }
+    ]));
+  }
+  function step1b() {
+    card();
+    CARD.appendChild(el('div', 'bibi-eyes', '🥀💔🥀'));
+    CARD.appendChild(el('div', 'bibi-title', 'Please, don\u2019t be angry with me…'));
+    CARD.appendChild(el('div', 'bibi-body', 'My Wajiha, I never want to hurt you — not even for a second. Whatever I did, it was born only from my love for you. Forgive me, and I will spend forever making it right. I adore you endlessly. There is no going back from here — only forward, with me.' ));
+    CARD.appendChild(actions([
+      { label: 'I forgive you ❤️', fn: step2 }
+    ]));
+  }
+  function step2() {
+    card();
+    CARD.appendChild(el('div', 'bibi-eyes', '😏💭😏'));
+    CARD.appendChild(el('div', 'bibi-title', 'Now tell me the truth…'));
+    CARD.appendChild(el('div', 'bibi-q', 'How much do you love me? 🥺'));
+    CARD.appendChild(actions([
+      { label: 'Less', fn: function () { naughty('Excuse me?? 😤 Wrong answer. Try again, love.'); } },
+      { label: 'More', fn: function () { naughty('Getting warmer… but not quite, darling 😌'); } },
+      { label: 'Infinity ∞', fn: step3a, soft: true }
+    ]));
+  }
+  function step3a() {
+    card();
+    CARD.appendChild(el('div', 'bibi-eyes', '∞💥💖'));
+    CARD.appendChild(el('div', 'bibi-title', 'That\u2019s my girl! Infinity and beyond!'));
+    var labels = ['Measuring your love\u2026', 'Wow, that is A LOT\u2026', 'Running the wifey-o-meter\u2026', 'Off the charts detected! 🔥', 'Result locked in ✅'];
+    var lab = el('div', 'bibi-meter-label', labels[0]);
+    var m = el('div', 'bibi-meter');
+    var bar = el('i', ''); m.appendChild(bar);
+    CARD.appendChild(lab);
+    CARD.appendChild(m);
+    var p = 0, done = false;
+    var iv = setInterval(function () {
+      if (done) return;
+      p += (Math.random() * 24) + 8;
+      if (p >= 100) { p = 100; done = true; clearInterval(iv); }
+      bar.style.width = p + '%';
+      lab.textContent = labels[Math.min(labels.length - 1, Math.floor((p / 100) * labels.length))];
+      if (p === 100) {
+        CARD.appendChild(el('div', 'bibi-meter-full', 'LOVE LEVEL: ∞ FOREVER 💖'));
+        CARD.appendChild(actions([{ label: 'Show me my surprise 🎁', fn: candleStep }]));
+      }
+    }, 260);
+  }
+  function candleStep() {
+    card();
+    CARD.appendChild(el('div', 'bibi-eyes', '🕯️🎂🕯️'));
+    CARD.appendChild(el('div', 'bibi-title', 'Blow out all 5 candles\u2026'));
+    CARD.appendChild(el('div', 'bibi-body', 'Tap each little flame out, and make a wish, my love.'));
+    var cake = el('div', 'bibi-cake');
+    var tray = el('div', 'bibi-tray');
+    var left = 5;
+    for (var i = 0; i < 5; i++) {
+      (function () {
+        var c = el('div', 'bibi-candle');
+        c.innerHTML = '<span class="bibi-flame">🔥</span><span class="bibi-smoke">💨</span><span class="bibi-stick"></span>';
+        c.addEventListener('click', function () {
+          if (c.classList.contains('out')) return;
+          c.classList.add('out');
+          left--;
+          var toast = CARD.querySelector('.bibi-toast');
+          if (toast) toast.textContent = left > 0 ? left + ' candles left to blow 💨' : 'All candles out… making a wish with you 🌠';
+          if (left === 0) {
+            setTimeout(function () {
+              card();
+              CARD.appendChild(el('div', 'bibi-eyes', '🌠😊🌠'));
+              CARD.appendChild(el('div', 'bibi-title', 'Wish made. All candles out!'));
+              CARD.appendChild(el('div', 'bibi-body', 'Now let the year ahead be as bright as your smile. Birthday magic: unlocked.'));
+              CARD.appendChild(actions([{ label: '🎂 It\u2019s my birthday gift!', fn: doReveal }]));
+            }, 700);
+          }
+        });
+        tray.appendChild(c);
+      })();
+    }
+    cake.appendChild(el('div', 'bibi-cake-frost', ''));
+    cake.appendChild(tray);
+    cake.appendChild(el('div', 'bibi-cake-base', ''));
+    cake.appendChild(el('div', 'bibi-plate', ''));
+    CARD.appendChild(cake);
+    CARD.appendChild(el('div', 'bibi-toast', '5 candles left to blow 💨'));
+  }
+  function doReveal() {
+    Q.classList.remove('bibi-open');
+    Q.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (window.__bibiOnReveal) setTimeout(window.__bibiOnReveal, 300);
+    confetti(160);
+    var b = el('div', '', '🎉 SURPRISE!! 🎂 Happy Birthday, my Wajiha! 💖');
+    b.id = 'bibi-banner';
+    document.body.appendChild(b);
+    setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 7000);
+  }
+  function confetti(n) {
+    var c = el('div', ''); c.id = 'bibi-confetti';
+    document.body.appendChild(c);
+    for (var i = 0; i < n; i++) {
+      var s = el('span', '', EMOJIS[i % EMOJIS.length]);
+      s.style.left = (Math.random() * 100) + 'vw';
+      s.style.fontSize = (14 + Math.random() * 18) + 'px';
+      s.style.animationDuration = (2.8 + Math.random() * 3.2) + 's';
+      s.style.animationDelay = (Math.random() * 0.8) + 's';
+      c.appendChild(s);
+    }
+    setTimeout(function () { if (c.parentNode) c.parentNode.removeChild(c); }, 7200);
+  }
+  function start() {
+    Q = document.getElementById('bibi-quest');
+    if (!Q) return;
+    Q.setAttribute('aria-hidden', 'false');
+    Q.classList.add('bibi-open');
+    document.body.style.overflow = 'hidden';
+    step1();
+  }
+  window.__bibiStart = start;
+
+  var done = false, t = setInterval(function () {
+    if (done) return;
+    try {
+      if (document.body && document.body.innerText && document.body.innerText.indexOf('A BIRTHDAY SURPRISE FOR') > -1) {
+        done = true; clearInterval(t); start();
+      }
+    } catch (e) {}
+  }, 400);
+})();
+</script>
+<script>
+(function () {
+  if (!window.__bibiOnReveal) {
+    var REASONS = [
+      'Your smile — it fixes my worst days without trying.',
+      'The way you say my name, like it is your favourite word.',
+      'How you love people — gently, completely, and without keeping score.',
+      'You remember the small things I forget I even said.',
+      'You laugh at my worst jokes and make me feel like a comedian.',
+      'The way you fall asleep on my shoulder, finally at peace.',
+      'You are strong for everyone, but soft only for me.',
+      'You steal the covers and the love stays the same.',
+      'The way you believe in me when I do not believe in myself.',
+      'You turn ordinary evenings into my favourite memories.',
+      'Your honesty, even when it is hard to say out loud.',
+      'How safe the world feels when your hand is in mine.',
+      'You dance with me even when there is no music.',
+      'Your eyes light up over the smallest blessings.',
+      'You forgive me faster than I deserve, but always teach me to grow.',
+      'You are my home — and home is not a place, it is you.',
+      'The panda love and the inside jokes only we understand.',
+      'You love me on my messy days, not just my best ones.',
+      'Every "I love you" from you still makes my heart race.',
+      'After 3.5 years, you still choose me — every single day.'
+    ];
+
+    function buildReasons() {
+      var sec = document.createElement('section');
+      sec.id = 'bibi-reasons';
+      var wrap = document.createElement('div');
+      wrap.className = 'bibi-r-wrap';
+      wrap.innerHTML = '<div style="font-family:\'Dancing Script\',cursive;font-size:40px;line-height:1.2;color:#9d174d;font-weight:700">Reasons I Love You</div>' +
+        '<div style="font-family:Inter,system-ui,sans-serif;font-size:14px;color:#9f1239;margin:4px 0 0">Tap each card — a reason from my heart to yours 💗</div>' +
+        '<div class="bibi-r-grid"></div>';
+      var grid = wrap.querySelector('.bibi-r-grid');
+      REASONS.forEach(function (r, i) {
+        var card = document.createElement('div');
+        card.className = 'bibi-r-card';
+        card.innerHTML = '<div class="bibi-r-inner"><div class="bibi-r-face bibi-r-front"><span class="bibi-r-num">' + (i + 1) + '</span><span class="bibi-r-heart">💗</span></div><div class="bibi-r-face bibi-r-back">' + r + '</div></div>';
+        card.addEventListener('click', function () { card.classList.toggle('flip'); });
+        grid.appendChild(card);
+      });
+      sec.appendChild(wrap);
+      var oursong = null;
+      document.querySelectorAll('section').forEach(function (s) {
+        if (s.innerText && s.innerText.indexOf('Our Song') > -1) oursong = s;
+      });
+      if (oursong) oursong.parentNode.insertBefore(sec, oursong);
+      else document.querySelector('main').appendChild(sec);
+    }
+
+    var lb = null;
+    function lightbox() {
+      if (!lb) {
+        lb = document.createElement('div');
+        lb.id = 'bibi-lightbox';
+        lb.innerHTML = '<div class="bibi-lb-frame"><button class="bibi-lb-x" aria-label="Close">✕</button><img alt=""/><div class="bibi-lb-cap"></div></div>';
+        document.body.appendChild(lb);
+        lb.addEventListener('click', function (e) {
+          if (e.target === lb || e.target.className === 'bibi-lb-x') close();
+        });
+      }
+      function close() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
+      function open(src, cap) {
+        lb.querySelector('img').src = src;
+        lb.querySelector('.bibi-lb-cap').textContent = cap || '';
+        lb.classList.add('open');
+        lb.setAttribute('aria-hidden', 'false');
+      }
+      document.addEventListener('click', function (e) {
+        var img = e.target;
+        if (lb.classList.contains('open')) return;
+        if (img && img.tagName === 'IMG' && img.src.indexOf('memory') > -1 && !img.closest('#bibi-quest')) {
+          open(img.src, (img.alt || ''));
+        }
+      }, true);
+    }
+
+    function buildThanks() {
+      var anchor = null;
+      document.querySelectorAll('section, footer').forEach(function (el) {
+        if (el.innerText && el.innerText.indexOf('Made with endless love') > -1) anchor = el;
+      });
+      if (!anchor) return;
+      var t = document.createElement('div');
+      t.id = 'bibi-thanks';
+      t.style.cssText = 'text-align:center;padding:56px 20px 70px;';
+      t.innerHTML = '<div style="font-size:26px">💖</div>' +
+        '<div style="font-family:\'Dancing Script\',cursive;font-weight:700;font-size:52px;line-height:1.15;color:#9d174d;margin-top:6px">Thank You, My Wajiha</div>' +
+        '<div style="font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.8;color:#9f1239;max-width:560px;margin:14px auto 0">Thank you for being you — for every smile, every quiet moment, and every memory we have made together. This little page is just a tiny echo of how much you mean to me.</div>' +
+        '<div style="font-family:\'Dancing Script\',cursive;font-weight:600;font-size:26px;color:#be123c;margin-top:20px">Forever yours,<br/>Abdul Ahad ❤️</div>';
+      anchor.insertAdjacentElement('afterend', t);
+    }
+
+    function startHeartTrail() {
+      var HEARTS = ['💖', '💗', '🩷', '❤️', '🌸', '🥰'];
+      document.addEventListener('pointerdown', function (e) {
+        var h = document.createElement('div');
+        h.id = 'bibi-heart';
+        h.textContent = HEARTS[Math.floor(Math.random() * HEARTS.length)];
+        h.style.left = e.clientX + 'px';
+        h.style.top = e.clientY + 'px';
+        h.style.fontSize = (14 + Math.random() * 16) + 'px';
+        h.style.setProperty('--rot', (Math.random() * 60 - 30) + 'deg');
+        document.body.appendChild(h);
+        setTimeout(function () { if (h.parentNode) h.parentNode.removeChild(h); }, 1900);
+      });
+    }
+
+    window.__bibiOnReveal = function () {
+      if (!document.getElementById('bibi-reasons')) buildReasons();
+      buildThanks();
+      lightbox();
+    };
+    startHeartTrail();
+  }
+})();
+</script></body></html>
